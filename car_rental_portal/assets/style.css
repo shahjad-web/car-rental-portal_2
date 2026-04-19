@@ -1,0 +1,237 @@
+/* ================= GENERAL ================= */
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+}
+
+/* ================= HERO SECTION ================= */
+
+.hero-section {
+    min-height: 90vh;
+}
+
+.hero-left {
+    background-color: #ffffff;
+}
+
+.hero-title {
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.hero-text {
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.hero-right {
+    background-image: url('images/car-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 90vh;
+}
+/* ================= CAR CARDS ================= */
+
+.card {
+    border: none;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.1);
+}
+
+.card img {
+    object-fit: cover;
+}
+
+/* ================= GENERAL ================= */
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* ================= HERO MODERN ================= */
+
+.hero-modern {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('images/car-bg.jpg') center center no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ================= FEATURES ================= */
+
+.feature-box {
+    padding: 30px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.feature-box:hover {
+    background-color: #ffffff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transform: translateY(-5px);
+}
+
+/* ================= CAR CARDS ================= */
+
+.modern-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.modern-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.modern-card img {
+    object-fit: cover;
+}
+
+/* ✅ Smooth font */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* ✅ Navbar polish */
+.navbar {
+    padding: 12px 0;
+}
+
+.navbar-brand {
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.nav-link {
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #0d6efd !important;
+}
+
+/* ✅ Card polish */
+.card {
+    border: none;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+/* ✅ Buttons */
+.btn {
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn-dark:hover {
+    background-color: #000;
+}
+
+.btn-primary:hover {
+    background-color: #084298;
+}
+
+/* ✅ Section spacing */
+section {
+    padding: 60px 0;
+}
+
+/* ✅ Footer polish */
+footer {
+    font-size: 14px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+.card {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+.card h3 {
+    font-weight: bold;
+}
+/* ===== Register Page Styling ===== */
+
+body {
+    background-color: #f4f6f9;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Center Card */
+.register-container {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card Styling */
+.register-card {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 15px;
+    border: none;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 30px;
+    background: #ffffff;
+}
+
+/* Heading */
+.register-card h3 {
+    font-weight: 600;
+}
+
+/* Inputs */
+.register-card .form-control {
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.register-card .form-control:focus {
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+    border-color: #0d6efd;
+}
+
+/* Button */
+.register-card .btn-primary {
+    border-radius: 8px;
+    padding: 10px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.register-card .btn-primary:hover {
+    background-color: #084298;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .register-card {
+        padding: 20px;
+    }
+}
